@@ -122,7 +122,7 @@ export default function Hero() {
         <div className="w-[270px] h-[270px] rounded-full bg-gradient-to-br from-orange-500 via-[#f5924a] to-[#fde8d4] p-1 shadow-lg">
           <div className="w-full h-full rounded-full bg-white p-1 overflow-hidden">
             <img
-              src="/dudububu.jpg"
+              src="/photo.jpeg"
               alt="profile"
               className="w-full h-full object-cover rounded-full"
             />
